@@ -1,0 +1,21 @@
+[project]
+name = "mytools"
+version = "0.1.0"
+description = "Red team toolkit - LanZou Cloud API & utilities"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx",
+    "aiohttp",
+    "beautifulsoup4",
+    "lxml",
+    "parsel",
+    "cloakbrowser[geoip]",
+    "playwright",
+]
+
+[project.optional-dependencies]
+dev = []
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.backends._legacy:_Backend"
